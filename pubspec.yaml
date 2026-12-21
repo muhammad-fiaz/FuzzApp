@@ -40,7 +40,7 @@ dependencies:
   flutter_vector_icons: ^1.0.0
   google_fonts: ^6.1.0
   share: ^2.0.4
-  url_launcher: ^6.0.3
+  url_launcher: ^6.3.3
   http: ^1.2.0
   html: ^0.15.0
   package_info: ^2.0.2
